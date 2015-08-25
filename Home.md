@@ -3,11 +3,11 @@ Neta
 
 - rails
   - api
-  - 一連の流れ
-    - 認証
-    - 投稿
-    - 取得
-  - gem何使ったらいいの？
+    - 一連の流れ
+      - 認証
+      - 投稿
+      - 取得
+    - gem何使ったらいいの？
 - javascript
   - redux の サンプル説明
   - 来週こそmithril
