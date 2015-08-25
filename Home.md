@@ -1,8 +1,8 @@
 Neta
 ====
 
-- rails
-  - api
+- Rails
+  - API
     - 一連の流れ
       - 認証
       - 投稿
