@@ -15,7 +15,8 @@ Neta
   - react-rails https://speakerdeck.com/hokaccha/react-rails-1
   - react component親子関係のつくり方
   - react componentテスト
-  - [ongoing] Promise http://azu.github.io/promises-book/
-  - React DnD + Redux
+  - > [ongoing] Promise http://azu.github.io/promises-book/
+  - > React DnD + Redux
 - [done] 120回記念！！！ クラフトビールを飲みながら○○
 - ちょうかんたんDDD?
+- もくもく・相談
