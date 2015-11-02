@@ -10,7 +10,7 @@ Neta
     - gem何使ったらいいの？
   - メタプログラミングRuby2読書会
   - Rails5 のアクションケーブル
-  - Rails5 のTubolinks
+  - Rails5 のTurbolinks
   - cookpadのchanko
     - mortorhead
     - ridgepole
