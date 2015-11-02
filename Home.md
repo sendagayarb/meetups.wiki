@@ -9,7 +9,11 @@ Neta
       - 取得
     - gem何使ったらいいの？
   - メタプログラミングRuby2読書会
-  - Rails5のアクションケーブル
+  - Rails5 のアクションケーブル
+  - Rails5 のTubolinks
+  - cookpadのchanko
+    - mortorhead
+    - ridgepole
 - javascript
   - [x] redux の サンプル説明
   - [x] 来週こそmithril
