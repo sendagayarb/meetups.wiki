@@ -9,6 +9,7 @@ Neta
       - 取得
     - gem何使ったらいいの？
   - メタプログラミングRuby2読書会
+  - Rails5のアクションケーブル
 - javascript
   - [x] redux の サンプル説明
   - [x] 来週こそmithril
