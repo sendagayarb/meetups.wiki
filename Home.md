@@ -8,6 +8,7 @@ Neta
       - 投稿
       - 取得
     - gem何使ったらいいの？
+  - メタプログラミングRuby2読書会
 - javascript
   - [x] redux の サンプル説明
   - [x] 来週こそmithril
