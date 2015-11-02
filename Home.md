@@ -9,9 +9,9 @@ Neta
       - 取得
     - gem何使ったらいいの？
 - javascript
-  - [done] redux の サンプル説明
-  - [done] 来週こそmithril
-  - [done] flux utils について学ぶ http://efcl.info/2015/08/24/flux-utils/
+  - [x] redux の サンプル説明
+  - [x] 来週こそmithril
+  - [x] flux utils について学ぶ http://efcl.info/2015/08/24/flux-utils/
   - react-rails https://speakerdeck.com/hokaccha/react-rails-1
   - react component親子関係のつくり方
   - react componentテスト
