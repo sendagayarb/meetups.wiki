@@ -17,7 +17,8 @@ Neta
   - react componentテスト
   - > [ongoing] Promise http://azu.github.io/promises-book/
   - [x] React DnD + Redux
-- [done] 120回記念！！！ クラフトビールを飲みながら○○
+  - [ ] formっぽい更新のあるものをreduxで作ってみた話
+- [x] 120回記念！！！ クラフトビールを飲みながら○○
 - ちょうかんたんDDD?
 - もくもく・相談
   - [ ] Railsでcookieにpath指定するとdeleteで消せなくなるのはなぜなのか
