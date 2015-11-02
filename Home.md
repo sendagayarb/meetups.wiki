@@ -1,7 +1,7 @@
 Neta
 ====
 
-- Rails
+- [x] Rails
   - API
     - 一連の流れ
       - 認証
