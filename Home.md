@@ -9,8 +9,9 @@ Neta
       - 取得
     - gem何使ったらいいの？
   - メタプログラミングRuby2読書会
-  - Rails5 のアクションケーブル
-  - Rails5 のTurbolinks
+  - ミシュラン対策
+    - Rails5 のアクションケーブル
+    - Rails5 のTurbolinks
   - cookpadのchanko
     - mortorhead
     - ridgepole
