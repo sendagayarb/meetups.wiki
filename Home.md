@@ -10,11 +10,14 @@ Neta
     - gem何使ったらいいの？
   - [ ] メタプログラミングRuby2読書会
   - [ ] ミシュラン対策
-    - [ ] Rails5 のアクションケーブル
+    - Rails5 のActionCable
+      - [x] デモ
+      - [ ] [Next]ソース読む
     - [ ] Rails5 のTurbolinks
   - [ ] cookpadのchanko
     - [ ] mortorhead
     - [ ] ridgepole
+  - [ ] [Next]データ分析するときのハマりどころ
 - javascript
   - [x] redux の サンプル説明
   - [x] 来週こそmithril
