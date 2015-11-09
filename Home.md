@@ -12,12 +12,13 @@ Neta
   - [ ] ミシュラン対策
     - Rails5 のActionCable
       - [x] デモ
-      - [ ] [Next]ソース読む
+      - [ ] >[Next]ソース読む
     - [ ] Rails5 のTurbolinks
   - [ ] cookpadのchanko
     - [ ] mortorhead
     - [ ] ridgepole
-  - [ ] [Next]データ分析するときのハマりどころ
+  - [x] gemのつくりかた
+  - [ ] >[Next]データ分析するときのハマりどころ
 - javascript
   - [x] redux の サンプル説明
   - [x] 来週こそmithril
@@ -31,7 +32,7 @@ Neta
 - [x] 120回記念！！！ クラフトビールを飲みながら○○
 - ちょうかんたんDDD?
 - もくもく・相談
-  - [ ] Railsでcookieにpath指定するとdeleteで消せなくなるのはなぜなのか
+  - [x] Railsでcookieにpath指定するとdeleteで消せなくなるのはなぜなのか
 
 懇親会案内
 =========
