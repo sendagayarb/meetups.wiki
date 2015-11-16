@@ -12,13 +12,13 @@ Neta
   - [ ] ミシュラン対策
     - Rails5 のActionCable
       - [x] デモ
-      - [ ] >[Next]ソース読む
+      - [next] ソース読む
     - [ ] Rails5 のTurbolinks
   - [ ] cookpadのchanko
     - [ ] mortorhead
     - [ ] ridgepole
   - [x] gemのつくりかた
-  - [ ] >[Next]データ分析するときのハマりどころ
+  - [x] データ分析するときのハマりどころ
 - javascript
   - [x] redux の サンプル説明
   - [x] 来週こそmithril
@@ -28,7 +28,7 @@ Neta
   - react componentテスト
   - > [ongoing] Promise http://azu.github.io/promises-book/
   - [x] React DnD + Redux
-  - [ ] formっぽい更新のあるものをreduxで作ってみた話
+  - [next] formっぽい更新のあるものをreduxで作ってみた話
 - [x] 120回記念！！！ クラフトビールを飲みながら○○
 - ちょうかんたんDDD?
 - もくもく・相談
