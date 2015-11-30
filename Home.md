@@ -12,11 +12,14 @@ Neta
   - [ ] ミシュラン対策
     - Rails5 のActionCable
       - [x] デモ
-      - [next] ソース読む
+      - [x] サンプルのソース読む
+      - [ ] Gemのソース読む
     - [ ] Rails5 のTurbolinks
-  - [ ] cookpadのchanko
-    - [ ] mortorhead
-    - [ ] ridgepole
+  - [ ] cookpad product etc
+    - [ ] chanko
+    - [ ] motorhead
+    - [ ] >ridgepole
+    - [ ] >roadworker
   - [x] gemのつくりかた
   - [x] データ分析するときのハマりどころ
 - javascript
