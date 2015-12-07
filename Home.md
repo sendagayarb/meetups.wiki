@@ -33,6 +33,7 @@ Neta
   - [x] React DnD + Redux
   - [next] formっぽい更新のあるものをreduxで作ってみた話
 - [x] 120回記念！！！ クラフトビールを飲みながら○○
+- [ ] メタプログラミングRuby 第2版 を読む
 - ちょうかんたんDDD?
 - もくもく・相談
   - [x] Railsでcookieにpath指定するとdeleteで消せなくなるのはなぜなのか
