@@ -1,6 +1,9 @@
 Neta
 ====
 
+- メタプログラミングRuby 第2版 を読む
+  - [x] Refinements
+  - [next] 第1章 頭文字M
 - Rails
   - API
     - 一連の流れ
@@ -8,7 +11,6 @@ Neta
       - [ ] 投稿
       - [ ] 取得
     - gem何使ったらいいの？
-  - [ ] メタプログラミングRuby2読書会
   - [ ] ミシュラン対策
     - Rails5 のActionCable
       - [x] デモ
@@ -32,8 +34,8 @@ Neta
   - > [ongoing] Promise http://azu.github.io/promises-book/
   - [x] React DnD + Redux
   - [next] formっぽい更新のあるものをreduxで作ってみた話
+  - [ ] Electron
 - [x] 120回記念！！！ クラフトビールを飲みながら○○
-- [ ] メタプログラミングRuby 第2版 を読む
 - ちょうかんたんDDD?
 - もくもく・相談
   - [x] Railsでcookieにpath指定するとdeleteで消せなくなるのはなぜなのか
