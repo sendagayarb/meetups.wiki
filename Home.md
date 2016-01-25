@@ -3,7 +3,7 @@ Neta
 
 - メタプログラミングRuby 第2版 を読む
   - [x] Refinements
-  - [next] 第1章 頭文字M
+  - [x] 第1章 頭文字M
 - Rails
   - API
     - 一連の流れ
@@ -11,11 +11,13 @@ Neta
       - [ ] 投稿
       - [ ] 取得
     - gem何使ったらいいの？
-  - [ ] ミシュラン対策
+  - [ ] The Rails Doctrine
+  - [ ] [Upgrading to Rails 5 Beta - The Hard Way](https://blog.heroku.com/archives/2016/1/22/rails-5-beta-upgrade)
+  - [ ] .rb Gメン対策 (JSばっかりやってると怒られます)
     - Rails5 のActionCable
       - [x] デモ
       - [x] サンプルのソース読む
-      - [ ] Gemのソース読む
+      - [x] Gemのソース読む
     - [ ] Rails5 のTurbolinks
   - [ ] cookpad product etc
     - [ ] chanko
