@@ -11,7 +11,8 @@ Neta
       - [ ] 投稿
       - [ ] 取得
     - gem何使ったらいいの？
-  - [ ] The Rails Doctrine
+  - >[ ] Rails 5 Changelog
+  - >[ ] The Rails Doctrine
   - [ ] [Upgrading to Rails 5 Beta - The Hard Way](https://blog.heroku.com/archives/2016/1/22/rails-5-beta-upgrade)
   - [ ] .rb Gメン対策 (JSばっかりやってると怒られます)
     - Rails5 のActionCable
@@ -22,8 +23,8 @@ Neta
   - [ ] cookpad product etc
     - [ ] chanko
     - [ ] motorhead
-    - [ ] >ridgepole
-    - [ ] >roadworker
+    - >[ ] ridgepole
+    - [ ] roadworker
   - [x] gemのつくりかた
   - [x] データ分析するときのハマりどころ
 - javascript
@@ -33,10 +34,10 @@ Neta
   - react-rails https://speakerdeck.com/hokaccha/react-rails-1
   - react component親子関係のつくり方
   - react componentテスト
-  - > [ongoing] Promise http://azu.github.io/promises-book/
+  - [ongoing] Promise http://azu.github.io/promises-book/
   - [x] React DnD + Redux
-  - [next] formっぽい更新のあるものをreduxで作ってみた話
-  - [ ] Electron
+  - [ ] formっぽい更新のあるものをreduxで作ってみた話
+  - >[ ] Electron by fukajun
 - [x] 120回記念！！！ クラフトビールを飲みながら○○
 - ちょうかんたんDDD?
 - もくもく・相談
