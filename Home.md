@@ -11,8 +11,9 @@ Neta
       - [ ] 投稿
       - [ ] 取得
     - gem何使ったらいいの？
-  - >[ ] Rails 5 Changelog
-  - >[ ] The Rails Doctrine
+  - [ ]> Rails 5 Changelog
+    - "Fix state being carried over from previous transaction.まで"
+  - [ ]> The Rails Doctrine
   - [ ] [Upgrading to Rails 5 Beta - The Hard Way](https://blog.heroku.com/archives/2016/1/22/rails-5-beta-upgrade)
   - [ ] .rb Gメン対策 (JSばっかりやってると怒られます)
     - Rails5 のActionCable
@@ -23,7 +24,7 @@ Neta
   - [ ] cookpad product etc
     - [ ] chanko
     - [ ] motorhead
-    - >[ ] ridgepole
+    - [ ]> ridgepole
     - [ ] roadworker
   - [x] gemのつくりかた
   - [x] データ分析するときのハマりどころ
@@ -37,7 +38,7 @@ Neta
   - [ongoing] Promise http://azu.github.io/promises-book/
   - [x] React DnD + Redux
   - [ ] formっぽい更新のあるものをreduxで作ってみた話
-  - >[ ] Electron by fukajun
+  - [ ]> Electron by fukajun
 - [x] 120回記念！！！ クラフトビールを飲みながら○○
 - ちょうかんたんDDD?
 - もくもく・相談
