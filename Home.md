@@ -6,6 +6,7 @@ Neta
   - [x] 第1章 頭文字M
   - [x] 第2章
   - [ ] 第3章
+- [Rubyのしくみ](https://estore.ohmsha.co.jp/titles/978427405065P) を読む
 - Rails
   - API
     - 一連の流れ
