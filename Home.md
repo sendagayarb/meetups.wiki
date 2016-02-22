@@ -31,7 +31,8 @@ Neta
     - [ ] roadworker
   - [x] gemのつくりかた
   - [x] データ分析するときのハマりどころ
-  - [ ] Nokogiri
+  - [ ] Nokogiri を使ってみる
+    - http://qiita.com/zakuroishikuro/items/01391da495c28b9b0dd3
 - javascript
   - [x] redux の サンプル説明
   - [x] 来週こそmithril
