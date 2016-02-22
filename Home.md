@@ -4,6 +4,8 @@ Neta
 - メタプログラミングRuby 第2版 を読む
   - [x] Refinements
   - [x] 第1章 頭文字M
+  - [x] 第2章
+  - [ ] 第3章
 - Rails
   - API
     - 一連の流れ
@@ -11,9 +13,9 @@ Neta
       - [ ] 投稿
       - [ ] 取得
     - gem何使ったらいいの？
-  - [ ] > Rails 5 Changelog
-    - "Fix state being carried over from previous transaction.まで"
-  - [ ] > The Rails Doctrine
+  - Rails 5 Changelog
+    - [x] ActiveRecord
+  - [ ] > [The Rails Doctrine](http://postd.cc/rails-doctrine/)
   - [ ] [Upgrading to Rails 5 Beta - The Hard Way](https://blog.heroku.com/archives/2016/1/22/rails-5-beta-upgrade)
   - [ ] .rb Gメン対策 (JSばっかりやってると怒られます)
     - Rails5 のActionCable
