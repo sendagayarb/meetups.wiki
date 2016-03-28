@@ -14,6 +14,8 @@ Neta
       - [ ] 投稿
       - [ ] 取得
     - gem何使ったらいいの？
+    - ドキュメント
+    - テスト
   - Rails 5 Changelog
     - [x] ActiveRecord
   - [ ] > [The Rails Doctrine](http://postd.cc/rails-doctrine/)
