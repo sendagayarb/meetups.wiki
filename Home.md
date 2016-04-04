@@ -5,7 +5,8 @@ Neta
   - [x] Refinements
   - [x] 第1章 頭文字M
   - [x] 第2章
-  - [ ] 第3章
+  - [x] 第3章
+  - [ ] 第4章
 - [Rubyのしくみ](https://estore.ohmsha.co.jp/titles/978427405065P) を読む
 - Rails
   - API
@@ -13,23 +14,24 @@ Neta
       - [x] 認証
       - [ ] 投稿
       - [ ] 取得
-    - gem何使ったらいいの？
-    - ドキュメント
-    - テスト
+    - [x] gem何使ったらいいの？
+    - [x] ドキュメント
+    - [x] テスト
+    - [ ] もっといろいろ話したい
   - Rails 5 Changelog
     - [x] ActiveRecord
-  - [ ] > [The Rails Doctrine](http://postd.cc/rails-doctrine/)
+  - [x] [The Rails Doctrine](http://postd.cc/rails-doctrine/)
   - [ ] [Upgrading to Rails 5 Beta - The Hard Way](https://blog.heroku.com/archives/2016/1/22/rails-5-beta-upgrade)
   - [ ] .rb Gメン対策 (JSばっかりやってると怒られます)
     - Rails5 のActionCable
       - [x] デモ
       - [x] サンプルのソース読む
       - [x] Gemのソース読む
-    - [ ] Rails5 のTurbolinks
+    - [ ] Rails5 のTurbolinks (Turbolinks5)
   - [ ] cookpad product etc
     - [ ] chanko
     - [ ] motorhead
-    - [ ] > ridgepole
+    - [ ] ridgepole
     - [ ] roadworker
   - [x] gemのつくりかた
   - [x] データ分析するときのハマりどころ
@@ -44,8 +46,9 @@ Neta
   - react componentテスト
   - [ongoing] Promise http://azu.github.io/promises-book/
   - [x] React DnD + Redux
-  - [ ] formっぽい更新のあるものをreduxで作ってみた話
-  - [ ] > Electron by fukajun
+  - [x] formっぽい更新のあるものをreduxで作ってみた話
+  - [x] Electron by fukajun
+  - [ ] Reduxはどうなのか
 - [x] 120回記念！！！ クラフトビールを飲みながら○○
 - ちょうかんたんDDD?
 - もくもく・相談
@@ -56,9 +59,11 @@ Neta
 
 sendagaya.rbは毎週あるので公式の懇親会というのは用意してませんが参加者でご飯でもというときに良さそうなお店をピックアップしました。
 
-- よなよなビアワークス南青山店 24:00まで
+- [よなよなビアワークス青山店](http://yonayonabeerworks.com/aoyama/) 24:00まで
   - 8人くらいなら
-- そばきり みよた 10:00まで
-  - お酒ない、カウンターで別々に座る
-- ひごの屋 24:00まで
-  - 月曜日だけ焼き鳥が半額なので、半額絞りをすると安上がり
+- [蕎麦きり みよた](http://tabelog.com/tokyo/A1306/A130602/13180620/) 22:00まで
+  - お酒ないのでちゃんと食事したいときに。カウンターで別々に座る。リーズナブル
+- [ひごの屋 表参道店](http://www.higonoya.jp/omotesando) 24:00まで
+  - 月曜日だけ焼き鳥が半額なので、半額縛りをすると安上がり
+- [HUB外苑前店](http://www.pub-hub.com/index.php/shop/detail/65) 24:00まで
+  - キャッシュオンで気楽
