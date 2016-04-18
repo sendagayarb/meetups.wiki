@@ -22,6 +22,7 @@ Neta
     - [x] ActiveRecord
   - [x] [The Rails Doctrine](http://postd.cc/rails-doctrine/)
   - [ ] [Upgrading to Rails 5 Beta - The Hard Way](https://blog.heroku.com/archives/2016/1/22/rails-5-beta-upgrade)
+  - [ ] [Rails セキュリティガイド](http://railsguides.jp/security.html)を読む
   - [ ] .rb Gメン対策 (JSばっかりやってると怒られます)
     - Rails5 のActionCable
       - [x] デモ
