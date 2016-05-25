@@ -29,6 +29,7 @@ Neta
       - [x] サンプルのソース読む
       - [x] Gemのソース読む
     - [ ] Rails5 のTurbolinks (Turbolinks5)
+  - [ ] OmniAuth
   - [ ] cookpad product etc
     - [ ] chanko
     - [ ] motorhead
@@ -38,7 +39,7 @@ Neta
   - [x] データ分析するときのハマりどころ
   - [ ] Nokogiri を使ってみる
     - http://qiita.com/zakuroishikuro/items/01391da495c28b9b0dd3
-- javascript
+- JavaScript
   - [x] redux の サンプル説明
   - [x] 来週こそmithril
   - [x] flux utils について学ぶ http://efcl.info/2015/08/24/flux-utils/
